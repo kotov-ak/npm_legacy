@@ -72,3 +72,6 @@ dmypy.json
 *.local
 *.env
 .env.*
+
+# Personal notes
+ai_imp.txt
